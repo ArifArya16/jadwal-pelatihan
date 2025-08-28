@@ -1,0 +1,74 @@
+body {
+  background-color: #e6f2ff;
+  font-family: Poppins, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.auth-container {
+  width: 40%;
+  min-width: 350px;
+  max-width: 400px;
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+  font-family: Poppins, sans-serif;
+}
+
+.auth-container h2 {
+  text-align: center;
+  margin-top: -10px;
+  margin-bottom: 15px;
+}
+
+.auth-container form {
+  margin-top: -5px;
+}
+
+.auth-container .formlabel {
+  margin-bottom: -5px;
+  margin-top: -2px;
+}
+
+.auth-container .form-control {
+  background: #ffffff;
+}
+
+.auth-container form input {
+  background: #ffffff;
+  padding: 6px;
+}
+
+.auth-container button {
+  padding: 10px;
+}
+
+.auth-container p {
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+/* Styling the buttons */
+.btn-login {
+  background-color: #007bff;
+  /* Primary button color */
+  color: white;
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.btn-login:hover {
+  background-color: #0056b3;
+  /* Darker shade on hover */
+}
+
+.alert {
+  margin-top: 1rem;
+  /* Space above alert messages */
+}

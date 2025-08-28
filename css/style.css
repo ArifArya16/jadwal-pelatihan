@@ -1,0 +1,280 @@
+/* Form Styles */
+.input-form {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  width: 50%;
+  height: 100%;
+}
+
+.form-group {
+  margin-top: -11px;
+  margin-bottom: 14px;
+}
+
+.form-group select {
+  width: 100%;
+  height: 35px;
+  padding: 5px 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background-color: white;
+  font-size: 12px;
+}
+
+.form-group input {
+  width: 97%;
+  height: 27px;
+  padding: 3px 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background-color: white;
+  font-size: 12px;
+}
+
+.form-group select:focus {
+  outline: none;
+  border-color: #99c2ff;
+  font-size: 12px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  font-size: 12px;
+  margin-top: 20px;
+  margin-bottom: 5px;
+}
+
+.btn-container {
+  text-align: right;
+  margin-top: 20px;
+}
+
+.btn {
+  padding: 8px 20px;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+}
+
+.button-group {
+  display: block;
+  margin-top: 10px;
+  text-align: center;
+  margin-bottom: -5px;
+}
+
+.button-group2 {
+  display: block;
+  margin-top: 10px;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.btn-primary {
+  width: 80px;
+  height: 28px;
+  padding: 3px;
+  background: #ff3333;
+  color: white;
+}
+
+.btn-primary:hover {
+  background: #bb2d3b;
+}
+
+.btn-secondary {
+  width: 80px;
+  height: 28px;
+  padding: 3px;
+  background: #ffffff;
+  margin-left: 10px;
+  border: 2px solid #000000;
+}
+
+.btn-secondary:hover {
+  background: rgb(230, 230, 230);
+}
+
+/* Schedule List Styles */
+
+.scroll-container {
+  width: 70%;
+  /* Sesuaikan dengan kebutuhan */
+  height: 90vh;
+  /* Sesuaikan dengan kebutuhan */
+  overflow-y: auto;
+  /* Aktifkan scrolling hanya pada sumbu Y */
+}
+
+.schedule-list {
+  width: 100%;
+  height: auto;
+}
+
+.input-search input {
+  width: 85%;
+  color: var(--text-clr);
+  padding: 10px 20px;
+  border-radius: 50px;
+  border: 0px;
+  margin-bottom: 20px;
+  margin-left: 30px;
+}
+
+.schedule-card {
+  width: 85%;
+  height: 100%;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  margin-left: 30px;
+  margin-top: -15px;
+}
+
+.schedule-header {
+  margin-top: -8px;
+  color: hsl(45, 94%, 21%);
+  background: #fff3cd;
+  padding: 8px 6px;
+  border-radius: 4px;
+  margin-bottom: 15px;
+  text-align: center;
+  font-size: 12px;
+}
+
+.schedule-title {
+  margin-top: -30px;
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.schedule-info {
+  color: #5f5959;
+  margin-bottom: 15px;
+  margin-top: -10px;
+  font-size: 12px;
+}
+
+.schedule-info-container {
+  width: 100%;
+}
+
+.content {
+  display: flex;
+  gap: 30px;
+}
+
+/* .content h3 {
+  font-size: 16px;
+  text-align: center;
+  margin-bottom: 20px;
+} */
+
+.badge {
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+  margin-left: 5px;
+}
+
+.badge-online {
+  background: #d1d4fb;
+  color: #ff0004;
+  font-weight: 500;
+  font-family: Roboto, sans-serif;
+}
+
+.badge-offline {
+  background: #d1d4fb;
+  color: #ff0004;
+}
+
+.action-buttons {
+  text-align: center;
+  margin-top: -15px;
+}
+
+.action-btn {
+  padding: 3px 12px;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+  margin-left: 10px;
+  font-size: 12px;
+}
+
+.left {
+  width: 80%;
+}
+
+.btn-delete {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: -30px;
+  width: 70px;
+  height: 25px;
+  padding: 3px;
+  font-size: 12px;
+}
+
+.btn-edit {
+  background-color: #0d6efd;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  width: 70px;
+  height: 25px;
+  padding: 3px;
+  font-size: 12px;
+}
+
+.btn-delete:hover {
+  background-color: #bb2d3b;
+}
+
+.btn-edit:hover {
+  background-color: #0b5ed7;
+}
+
+.btn-publish {
+  width: 95px;
+  height: 25px;
+  background: #28a745;
+  color: white;
+  justify-content: center;
+}
+
+.btn-publish:hover {
+  background: rgb(33, 134, 56);
+}
+
+.btn-reschedule {
+  width: 115px;
+  height: 25px;
+  background: #007bff;
+  color: white;
+}
+
+.btn-reschedule:hover {
+  background: rgb(5, 100, 200);
+}
+
+.btn-cancel {
+  width: 115px;
+  height: 25px;
+  background: #dc3545;
+  color: white;
+}
+
+.btn-cancel:hover {
+  background: #bb2d3b;
+}
